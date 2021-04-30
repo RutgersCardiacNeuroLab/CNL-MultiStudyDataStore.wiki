@@ -1,7 +1,7 @@
 # Project Background
-# Project Setup
+# Documentation
 * [User Roles](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/User-Roles)
-# Administration Scripts and Tips
+# Scripts & Processes
 * [How-To: Assigning Users to Roles](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/How-To:-Assigning-Users-to-Roles)
 * [How-To: Configuring and Persisting Server Variables](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/How-To:-Configuring-and-Persisting-Server-Variables)
 # Diagrams
