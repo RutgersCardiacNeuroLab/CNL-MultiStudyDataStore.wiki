@@ -1,5 +1,5 @@
 # Project Background
-# [Project Setup](https://github.com/auricgm/RutgersCNL/wiki/Project-Setup)
+# [Project Setup]
 * [User Roles](https://github.com/auricgm/RutgersCNL/wiki/User-Roles)
 # How-To: Administration Scripts and Tips
 * [How-To: Assigning Users to Roles](https://github.com/auricgm/RutgersCNL/wiki/How-To:-Assigning-Users-to-Roles)
