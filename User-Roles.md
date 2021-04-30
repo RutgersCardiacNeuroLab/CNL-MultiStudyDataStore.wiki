@@ -1,6 +1,6 @@
 # Role: ViewStudyData
 **Description:**
-* This role is able to view study data in statistical programs using ODBC (e.g. SPSS, STATA)
+* This role is able to view study data in statistical programs using ODBC (e.g. SPSS, Stata)
 * This role can run view-only queries on study data using a database management tool (e.g. DBeaver, MySQL Workbench)
 * This role can run queries on structural data (e.g. to determine how study data should be structured in Excel/CSV files prior to ingestion to the CNL database.
 
