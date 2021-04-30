@@ -1,3 +1,5 @@
+# == NOTE: this document is in process ==
+
 # Step 1: Create and/or Select Your Data Groups
 At the time of this writing, Data Groups represent either a standardized set of demographic data or a Test Instrument. The data in any study can be represented with a combination combination of one or more data groups. 
 
