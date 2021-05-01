@@ -1,5 +1,5 @@
 * test
-** test2
+- test2
 # Documentation
 
 ## Requirements and Rationale
