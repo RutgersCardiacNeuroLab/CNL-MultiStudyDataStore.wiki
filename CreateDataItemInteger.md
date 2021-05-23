@@ -18,15 +18,15 @@ Below is how you'll execute this procedure using a SQL Editor such as MYSQL Work
 # Example Procedure Call
 `CALL CreateDataItemInteger(@DataItemGroupName, 'Worrying too much about different things', 3, 1, 0, 0, 3);`
 # Example Results
-|DataItemId|DataItemTypeId|DataGroupId|Text|Ordinal|AllowNulls|IsCalculated|MinValue|MaxValue|
-|-|-|-|-----------------------------------------------------------------|-|-|-|-|-|
-|107|2|6|Feeling nervous, anxious or on edge|1|1|0|0|3|
-|108|2|6|Not being able to stop or control worrying|2|1|0|0|3|
-|113|2|6|Worrying too much about different things|3|1|0|0|3|
-|109|2|6|Trouble relaxing|4|1|0|0|3|
-|110|2|6|Being so restless that it is hard to sit still|5|1|0|0|3|
-|111|2|6|Becoming easily annoyed or irritable|6|1|0|0|3|
-|112|2|6|Feeling afraid as if something awful might happen|7|1|0|0|3|
+|DataItemId|DataItemTypeId|DataGroupId|Text|Ordinal|AllowNulls|MinDate|MaxDate|Precision|Scale|IsCalculated|MinValue|MaxValue|MaxLength|AllowTruncation|
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|135|2|6|Feeling nervous, anxious or on edge|1|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|136|2|6|Not being able to stop or control worrying|2|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|141|2|6|Worrying too much about different things|3|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|137|2|6|Trouble relaxing|4|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|138|2|6|Being so restless that it is hard to sit still|5|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|139|2|6|Becoming easily annoyed or irritable|6|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
+|140|2|6|Feeling afraid as if something awful might happen|7|1|NULL|NULL|NULL|NULL|0|0|3|NULL|NULL|
 
 # Example Errors
 `CALL CreateDataItemInteger(@DataItemGroupName, 'ordinal too high', 4, 1, 0, 0, 3);`
