@@ -19,7 +19,7 @@ Below is how you'll execute this procedure using a SQL Editor such as MYSQL Work
 `CALL `CreateDataItemInteger`(@DataItemGroupName, 'Worrying too much about different things', 3, 1, 0, 0, 3);`
 # Example Results
 |DataItemId|DataItemTypeId|DataGroupId|Text|Ordinal|AllowNulls|IsCalculated|MinValue|MaxValue|
-|-|-|-|-|-|-|-|-|-|
+|-|-|-|-----------------------------------------------------------------|-|-|-|-|-|
 |107|2|6|Feeling nervous, anxious or on edge|1|1|0|0|3|
 |108|2|6|Not being able to stop or control worrying|2|1|0|0|3|
 |113|2|6|Worrying too much about different things|3|1|0|0|3|
