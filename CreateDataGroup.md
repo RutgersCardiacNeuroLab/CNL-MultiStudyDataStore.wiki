@@ -11,5 +11,6 @@ You'll need at least one instrument and one set of demographic data to move forw
 `Call CreateDataGroup('Demographic', 'TEST Education');`
 # Example Results
 |DataGroupType|Name|
-|--------------|----|
+|-|-|
 |Demographic|TEST Education|
+# Example Errors
