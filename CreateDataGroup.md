@@ -14,3 +14,10 @@ You'll need at least one instrument and one set of demographic data to move forw
 |-|-|
 |Demographic|TEST Education|
 # Example Errors
+|errornumber|returnedsqlstate|message|
+|-|-|-|
+|1062|23000|Duplicate entry 'TEST Education' for key 'datagroup.datagroup_un'|
+
+|errornumber|returnedsqlstate|message|
+|-|-|-|
+|1048|23000|Column 'DataGroupTypeId' cannot be null|
