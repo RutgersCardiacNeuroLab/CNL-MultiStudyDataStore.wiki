@@ -39,7 +39,7 @@ Below is how you'll execute this procedure using a SQL Editor such as MYSQL Work
 |-|-|-|
 |1644|45000|The ordinal value for a new item must be >= 1.|
 
-`CALL CreateDataItemInteger('==INVALID_DATA_ITEM_GROUP_NAME==', '==INVALID_DATA_ITEM_GROUP_NAME==', null, 1, 0, 0, 3);`
+`CALL CreateDataItemInteger('==INVALID_DATA_ITEM_GROUP_NAME==', '==INVALID_DATA_ITEM_NAME==', null, 1, 0, 0, 3);`
 |errornumber|returnedsqlstate|message|
 |-|-|-|
 |1048|23000|Column 'DataGroupId' cannot be null|
