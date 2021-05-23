@@ -4,8 +4,8 @@ You'll need at least one instrument and one set of demographic data to move forw
 
 # Parameters
 * DataGroupType: This will be one of the following text values:
-** 'Demographic'
-** 'Test Instrument'
+    * 'Demographic'
+    * 'Test Instrument'
 * Name: The unique name you want to give your datagroup
 # Example Procedure Call
 Call CreateDataGroup('Demographic', 'TEST Education');
