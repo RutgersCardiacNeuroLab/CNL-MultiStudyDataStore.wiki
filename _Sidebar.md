@@ -7,7 +7,8 @@
 # User Tasks By Role
 * Administrator Role
     * Setting Up A Study
-        * [Create a New Study](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/Create-a-New-Study)
+        * [Create Data Group](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/CreateDataGroup)
+        * [Create Data Group](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/CreateDataItem)
     * Security
         * [Assigning Users to Roles](https://github.com/RutgersCardiacNeuroLab/CNL-MultiStudyDataStore/wiki/How-To:-Assigning-Users-to-Roles)
         * Reset Passwords
