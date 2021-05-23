@@ -16,7 +16,7 @@ Below is how you'll execute this procedure using a SQL Editor such as MYSQL Work
 * MaxValue: the maximum accepted value.
 
 # Example Procedure Call
-`CALL `CreateDataItemInteger`(@DataItemGroupName, 'Worrying too much about different things', 3, 1, 0, 0, 3);`
+`CALL CreateDataItemInteger(@DataItemGroupName, 'Worrying too much about different things', 3, 1, 0, 0, 3);`
 # Example Results
 |DataItemId|DataItemTypeId|DataGroupId|Text|Ordinal|AllowNulls|IsCalculated|MinValue|MaxValue|
 |-|-|-|-----------------------------------------------------------------|-|-|-|-|-|
@@ -29,17 +29,17 @@ Below is how you'll execute this procedure using a SQL Editor such as MYSQL Work
 |112|2|6|Feeling afraid as if something awful might happen|7|1|0|0|3|
 
 # Example Errors
-`CALL `CreateDataItemInteger`(@DataItemGroupName, 'ordinal too high', 4, 1, 0, 0, 3);`
+`CALL CreateDataItemInteger(@DataItemGroupName, 'ordinal too high', 4, 1, 0, 0, 3);`
 |errornumber|returnedsqlstate|message|
 |-|-|-|
 |1644|45000|The ordinal value for a new data item cannot exceed the total number of dataitems in the datagroup.|
 
-`CALL `CreateDataItemInteger`(@DataItemGroupName, 'ordinal too low', 0, 1, 0, 0, 3);`
+`CALL CreateDataItemInteger(@DataItemGroupName, 'ordinal too low', 0, 1, 0, 0, 3);`
 |errornumber|returnedsqlstate|message|
 |-|-|-|
 |1644|45000|The ordinal value for a new item must be >= 1.|
 
-`CALL `CreateDataItemInteger`('==INVALID_DATA_ITEM_GROUP_NAME==', '==INVALID_DATA_ITEM_GROUP_NAME==', null, 1, 0, 0, 3);`
+`CALL CreateDataItemInteger('==INVALID_DATA_ITEM_GROUP_NAME==', '==INVALID_DATA_ITEM_GROUP_NAME==', null, 1, 0, 0, 3);`
 |errornumber|returnedsqlstate|message|
 |-|-|-|
 |1048|23000|Column 'DataGroupId' cannot be null|
