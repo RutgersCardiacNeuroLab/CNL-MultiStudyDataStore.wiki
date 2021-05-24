@@ -1,6 +1,11 @@
-Data items represent the demographic or test instrument questions for a given study. In this case, we're creating integer data items. Examples include numeric data in a standard likert scale. For this example, we're using the GAD-7 test instrument due to its public availability.
+Data items represent the demographic or test instrument questions for a given study. There are different procedures for entering data items depending on the primitive data type of the values you want to collect. They are:
+* CreateDataItemBit
+* CreateDataItemDate
+* CreateDataItemDecimal
+* CreateDataItemInteger
+* CreateDataItemText
 
-Below is how you'll execute this procedure using a SQL Editor such as MYSQL Workbench:
+You can create new DataItems using a SQL Editor such as MYSQL Workbench as documented below:
 
 # Common Parameters
 The following parameters are common to all CreateDataItem... procedures:
