@@ -3,10 +3,10 @@ Data Groups represent either a standardized set of demographic data or a Test In
 You can create new DataGroups using a SQL Editor such as MYSQL Workbench as documented below:
 
 # Parameters
-* DataGroupType: This will be one of the following text values:
+* **DataGroupType:** This will be one of the following text values:
     * 'Demographic'
     * 'Test Instrument'
-* Name: The unique name you want to give your datagroup
+* **Name:** The unique name you want to give your datagroup
 # Example Procedure Call
 `Call CreateDataGroup('Demographic', 'TEST Education');`
 # Example Results
