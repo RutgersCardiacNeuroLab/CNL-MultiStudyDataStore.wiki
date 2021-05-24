@@ -1,6 +1,6 @@
-Data Groups represent either a standardized set of demographic data or a Test Instrument. The data in any study can be represented with a combination combination of one or more data groups. 
+Data Groups represent either a standardized set of demographic data or a Test Instrument. The data in any study can be represented with a combination combination of one or more data groups. You'll need at least one instrument or one set of demographic data to get started. If you have already created the data groups you need when setting up a previous study, you're in good shape. If not, you'll need to create the data groups.
 
-You'll need at least one instrument and one set of demographic data to move forward. If the data groups already exist from a separate study, you're in good shape. If not, you'll need to create the data groups. Below is how you'll create a datagroup using a SQL Editor such as MYSQL Workbench:
+You can create new DataGroups using a SQL Editor such as MYSQL Workbench as documented below:
 
 # Parameters
 * DataGroupType: This will be one of the following text values:
